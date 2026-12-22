@@ -1,0 +1,15 @@
+{
+  "name": "mystetstvo-mizh-riadkamy",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "images": "node download-images.js",
+    "dev": "node server.js",
+    "check": "node --check public/app.js && node --check public/eras.js && node --check public/extras-data.js && node --check public/extras.js && node --check public/features.js && node --check public/media.js && node --check public/materials.js && node --check server.js && node --check public/translate.js && node --check public/videos.js && node --check public/writers-data.js && node --check public/writers.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

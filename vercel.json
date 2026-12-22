@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/material/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/:page(dialog|paintings|writers|books|book-art|eras|gallery|quiz|about|sources)",
+      "destination": "/index.html"
+    }
+  ]
+}
